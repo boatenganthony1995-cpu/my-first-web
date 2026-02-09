@@ -1,0 +1,83 @@
+*{
+    padding:5;
+    margin:5;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color:rgb(232, 228, 186);
+}
+
+h1{
+    background-color:aquamarine;
+    font-family:'Times New Roman', serif;
+    font-weight:1rem;
+    text-align:center;
+}
+
+h2,h3{
+    color:rgb(45, 53, 62);
+    margin-top:20px;
+    margin-bottom:10px;
+    font-size: 1.5rem;
+}
+
+p{
+    font-size:1.2rem;
+}
+
+img{
+    width:1450px;
+    border:2px solid rgb(249, 249, 249);
+    margin:5px auto;
+    padding:5px;
+}
+
+ul{
+    padding:10px;
+    font-size:1rem;
+}
+
+ol{
+    list-style-type:lower-alpha;
+    font-size: 1rem;
+}
+
+table{
+    width:80%;
+    text-align: center;
+    border:3px solid black;
+}
+
+
+table, th, td{
+    border:1px solid black;
+}
+
+
+th{
+    background-color: whitesmoke;
+    font-size:1.5rem;
+    padding-bottom:10px;
+}
+
+td{
+    padding:10px;
+}
+
+.make{
+    font-weight:bold;
+    color:black;
+}
+
+#box{
+    width:50px;
+    text-align:center;
+    border:2px solid rgb(9, 60, 9);
+    display:grid;
+    
+}
+
+
+
